@@ -9,7 +9,7 @@ Dayvian will bring mailboxes, shared inboxes and calendars into one web workspac
 
 **Status:** in early development. There is no release to install yet.
 
-[Visit the website and try the workspace preview](https://dayvian-official.github.io/)
+[Visit the website and try the workspace preview](https://dayvian.com/)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dayvian-official/.github/main/profile/images/workspace-dark.png">
