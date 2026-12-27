@@ -5,9 +5,9 @@
 
 ### Self-hosted mail, calendar and teamwork for your team
 
-Dayvian brings mail, calendars, contacts, chat, notes and tasks into one web workspace that runs on servers you control.
+Dayvian brings mail, calendars, contacts, chat, calls, notes, tasks and automations into one web workspace that runs on servers you control.
 
-**Status:** in development and in daily testing. There is no release to install yet.
+**Status:** in a private pilot that handles real mail. There is no release to install yet.
 
 [Visit the website and try the workspace preview](https://dayvian.com/)
 
@@ -25,20 +25,26 @@ Dayvian brings mail, calendars, contacts, chat, notes and tasks into one web wor
 | **Web** | The workspace and administration, in the browser |
 | **Mail engine** | Our own Go server for mail, calendars, contacts, search and delivery |
 | **Identity** | Passkeys on each of your devices, single sign-on and your existing OpenID Connect provider |
-| **Chat** | One to one, groups, and teams with channels. Admins cannot read along |
+| **Chat** | One to one, groups, and teams with channels, with audio and video calls. The admin pages cannot open a chat |
 | **Notes** | Notebooks for a person and for a team |
 | **Tasks** | Ask somebody for something, or keep a list for yourself |
-| **App** | Mail and contacts on a phone, Android first |
+| **Automation** | When something happens, do this: across calendar, tasks, notes and more |
+| **App** | Mail, calendar, contacts and notes on a phone, Android first. No download yet |
 
 Each app is a service of its own, with its own data and its own switch. An installation runs only what it needs.
 
 ### Roadmap
 
-1. **Mail, calendar, contacts and identity.** Built, in testing.
-2. **Chat, notes and tasks.** Built, in testing.
-3. **Calls.** Audio, video and screen sharing from a chat. In progress.
-4. **Automation.** Predictable rules and optional AI, using a model the operator chooses. Later.
+1. **Mail, calendar, contacts and identity.** In the pilot. An independent security review comes before a public release.
+2. **Chat, calls, notes and tasks.** In the pilot, with calls in the browser.
+3. **Automation.** The first automations are in the pilot. Mail rules and webhooks come next.
+4. **Phones.** Android is in progress. iPhone and iPad come after.
+5. **Optional AI.** With a model the operator chooses. Later.
+
+### Open source
+
+[**jmap**](https://github.com/dayvian-official/jmap) is our Go library for adding [JMAP](https://jmap.io) to a server that has its own storage. It is in early development, under the Apache 2.0 licence.
 
 ---
 
-Dayvian is a product of ProjectSource, KvK number 86758268. The product source code is proprietary and is not public.
+Dayvian is a product of ProjectSource, KvK number 86758268. Apart from the open source library above, the source code is proprietary and is not public.
