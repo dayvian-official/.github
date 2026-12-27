@@ -9,14 +9,14 @@ Dayvian brings mail, calendars, contacts, chat, calls, notes, tasks and automati
 
 **Status:** in a private pilot that handles real mail. There is no release to install yet.
 
-[Visit the website and try the workspace preview](https://dayvian.com/)
+[Website](https://dayvian.com/) · [Try the preview](https://dayvian.com/preview/) · [Documentation](https://dayvian.com/docs/) · [LinkedIn](https://www.linkedin.com/company/dayvian)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dayvian-official/.github/main/profile/images/workspace-dark.png">
-  <img src="https://raw.githubusercontent.com/dayvian-official/.github/main/profile/images/workspace-light.png" alt="Design preview of the Dayvian workspace: views and folders on the left, a message list, an open invitation and the day's agenda">
+  <img src="https://raw.githubusercontent.com/dayvian-official/.github/main/profile/images/workspace-light.png" alt="The Dayvian inbox: folders on the left, a list of messages, and an open message">
 </picture>
 
-<sub>Design preview with sample data.</sub>
+<sub>The product, with made-up people and messages.</sub>
 
 ### What we are building
 
